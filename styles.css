@@ -69,3 +69,10 @@ nav ul {
     display: flex;
     justify-content: center;
 }
+.cartucho{
+    position: absolute;
+    right: -25px;
+    bottom: 4px;
+    width: 45px;
+    height: 80px;
+}
